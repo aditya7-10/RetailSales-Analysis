@@ -17,7 +17,7 @@ This project focuses on analyzing retail sales data using Power BI to understand
 - Revenue per Customer
 
 ## 📈 Key Features
-- Interactive 12-page Power BI dashboard
+- Interactive 11-page Power BI dashboard
 - Sales performance analysis
 - Country-wise revenue analysis
 - Year-wise and seasonal sales trends
